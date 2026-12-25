@@ -1,6 +1,6 @@
 import Foundation
 import Primitives
-import Testing
+import TestFlows
 
 // The original plate casing APIs were relocated to Primitives. Keep their
 // observable regressions here until the responsibility is fully moved upstream.
